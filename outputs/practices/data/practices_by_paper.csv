@@ -1,0 +1,109 @@
+paper,Author,Country,system_groups,design,water_regime,Agroforestry,Fertiliser,Other,Rotation,Soil cover / residues,Tillage,Variety,Water,Weeding
+AC0002,Farsia Djidjonri,Cameroon,Cereal + legume; Multi-crop (3+ crops); Vegetable-based,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","","","","","",Hand Weeding
+AC0007,Ndakidemi,South Africa,Cereal + legume,Simultaneous intercrop,Rainfed,"","","","","",Conventional Tillage,"","",Hand Weeding
+AC0010,Chabi-Olaye,Cameroon,Cereal + legume; Root/tuber + cereal,Simultaneous intercrop,Rainfed,"","","","","","",Improved Varieties,"",Hand Weeding
+AC0012,Ramkat,Kenya,Vegetable-based,Simultaneous intercrop,Rainfed,"","","","","","",Improved Varieties,"",""
+AC0017,Nyirenda,Malawi,Cereal + legume,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","",Mulch,Reduced Tillage,Improved Varieties,"",Hand Weeding
+AC0043,Bitew,Ethiopia,Cereal + legume,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","","",Conventional Tillage,Improved Varieties,"",""
+AC0055,"","",Root/tuber + cereal,Simultaneous intercrop,Not recorded,,,,,,,,,
+AC0168,Bado,Niger,Cereal + legume,Simultaneous intercrop + Tree-based (alley / agroforestry),Rainfed,Other Agroforestry,Inorganic Fertilizer,"","","",Conventional Tillage,Improved Varieties,"",Hand Weeding
+AG0008,El-Gaid,Egypt,Vegetable-based,Simultaneous intercrop,Irrigated,"","","","","","",Improved Varieties,"",""
+AG0025,Isaacs,Rwanda,Cereal + legume,Simultaneous intercrop,Rainfed,"","","","","","",Improved Varieties,"",Hand Weeding
+AG0078,Sanou,Burkina Faso,Cereal + legume,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer; Organic Fertilizer,"","","",Conventional Tillage,Improved Varieties,"",Hand Weeding
+AG0084,Naab,Ghana,Cereal + legume,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","",Crop Residue,Reduced Tillage,Improved Varieties,"",Chemical Weeding (Herbicides); Hand Weeding
+AG0091,Mballa,Cameroon,Cereal + legume,Simultaneous intercrop,Rainfed,"","","","","","",Improved Varieties,"",Hand Weeding
+AG0103,Thierfelder,Zimbabwe,Cereal + legume,Simultaneous intercrop,Rainfed,"","","","",Mulch,Reduced Tillage,Improved Varieties,"",Hand Weeding
+AG0104,Mbah,Nigeria,Root/tuber + legume,Simultaneous intercrop,Rainfed,"","","","","",Conventional Tillage,Improved Varieties; Unimproved Variety,"",Hand Weeding
+AG0117,Kwena,Kenya,Cereal + legume,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","",Crop Residue Incorporation,Conventional Tillage,Improved Varieties,"",Hand Weeding
+AG0120,Tsujimoto,Mozambique,Cereal + legume,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","","","",Improved Varieties,"",Hand Weeding
+AG0136,Metwally,Egypt,Cereal + legume,Simultaneous intercrop,Irrigated,"","","","","","","",Deficit Irrigation; Irrigation; Water Harvesting,""
+AG0137,Tsegay,Ethiopia,Cereal + legume,Simultaneous intercrop,Irrigated,"",Inorganic Fertilizer,"","","",Conventional Tillage; Reduced Tillage,Improved Varieties,Irrigation; Supplemental Irrigation,Hand Weeding
+AN0005,Galil,Egypt,Other,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","","","",Improved Varieties,"",""
+AN0062,Trail,Senegal,Cereal + legume,Simultaneous intercrop,Rainfed,"","","","",Crop Residue,Conventional Tillage,Improved Varieties,"",Hand Weeding
+AN0076,Singh,Cameroon,Multi-crop (3+ crops); Vegetable-based,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","",Crop Residue,Conventional Tillage,Improved Varieties,"",Hand Weeding
+AN0081,Takim,Nigeria,Cereal + legume,Simultaneous intercrop,Rainfed,"","","","","",Conventional Tillage,Unimproved Variety,"",Chemical Weeding (Herbicides)
+CJ0003,Rapholo,South Africa,Cereal + legume,Simultaneous intercrop,Rainfed,"","","","","",Conventional Tillage,Improved Varieties,"",Hand Weeding
+CJ0004,Olorunnisomo,Nigeria,Vegetable-based,Simultaneous intercrop,Irrigated,"","","","","",Conventional Tillage,"",Supplemental Irrigation,Hand Weeding
+CJ0010,Musokwa,South Africa,Cereal + legume,Simultaneous intercrop,Rainfed,"","","","","","",Improved Varieties,"",Hand Weeding
+CJ0011,Yimer,Ethiopia,Cereal + legume,Double cropping + Relay intercrop + Sequential intercrop + Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","","","",Improved Varieties,"",Hand Weeding
+CJ0026,Mupangwa,Zambia,Cereal + legume,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","",Crop Residue; Mulch,"",Improved Varieties,"",Chemical Weeding (Herbicides); Hand Weeding
+CJ0030,Mugi-Ngenga,Tanzania,Cereal + legume,Relay intercrop + Simultaneous intercrop,Rainfed,"","","","","","",Improved Varieties,"",Hand Weeding
+CJ0037,"","",Root/tuber + cereal,Simultaneous intercrop,Not recorded,,,,,,,,,
+CJ0042,El-Mehy,Egypt,Cereal + legume,Relay intercrop,Rainfed,"",Inorganic Fertilizer,"","","",Conventional Tillage,Improved Varieties,"",Hand Weeding
+CJ0047,Ndengu,Malawi,Cereal + legume,Simultaneous intercrop,Rainfed,"",Organic Fertilizer,"","","",Conventional Tillage,Improved Varieties,"",""
+CJ0057,Latati,Algeria,Cereal + legume,Simultaneous intercrop,Rainfed,,,,,,,,,
+CJ0058,Munisse,Mozambique,Vegetable-based,Simultaneous intercrop,Rainfed,,,,,,,,,
+CJ0074,Nassary,Tanzania,Cereal + legume,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","","","",Improved Varieties,"",""
+CJ0105,Keba,Ethiopia,Cereal + legume,Relay intercrop,Rainfed,"",Inorganic Fertilizer,"","","",Conventional Tillage,Improved Varieties,"",Hand Weeding
+CJ0124,Hoeschle-Zeledon,Ghana,Cereal + legume,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","","",Conventional Tillage,"","",Hand Weeding
+CJ0125,Abdoul-Karim,Niger,Cereal + legume,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","","",Conventional Tillage,Improved Varieties,"",Hand Weeding
+CJ0159,Tchapga,Cameroon,Root/tuber + legume,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","",Mulch,"","","",Hand Weeding
+CJ0163,Asiwe J.N.A.,South Africa,Cereal + legume,Simultaneous intercrop,Irrigated,"",Inorganic Fertilizer,"","","","",Improved Varieties,Supplemental Irrigation,Chemical Weeding (Herbicides); Hand Weeding
+DK0016,Alemayehu,Ethiopia,Unidentified (single-crop label),Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","","","",Improved Varieties,"",Hand Weeding
+DK0064,Falconnier,Mali,Cereal + legume,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer; Organic Fertilizer,"","","",Conventional Tillage,Improved Varieties; Unimproved Variety,Water Harvesting,Hand Weeding
+DK0073,Kermah,Ghana,Cereal + legume,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","","",Conventional Tillage,Improved Varieties,"",Hand Weeding
+DK0110,Masvaya,Zimbabwe,Cereal + legume,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","","",Conventional Tillage,Improved Varieties,"",Chemical Weeding (Herbicides); Hand Weeding
+DK0117,Midega,Kenya,Cereal + legume,Simultaneous intercrop + Tree-based (alley / agroforestry),Rainfed,Alleycropping,Inorganic Fertilizer,"","","","",Improved Varieties; Unimproved Variety,"",Hand Weeding
+DK0148,Rusinamhodzi,Tanzania,Cereal + legume,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","",Crop Residue; Mulch,Conventional Tillage; Reduced Tillage,Improved Varieties,"",Chemical Weeding (Herbicides); Hand Weeding
+DM0016,Tehulie,Ethiopia,Tree-based (agroforestry / perennial),Tree-based (alley / agroforestry),Rainfed,Multistrata Agroforestry,"",pH Control,"","","",Improved Varieties,"",""
+EO0019,Salau,Nigeria,Vegetable-based,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","","","",Improved Varieties; Unimproved Variety,"",Hand Weeding
+EO0024,Mthembu,South Africa,Cereal + legume; Unidentified (single-crop label),Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,pH Control,"","","",Improved Varieties,"",""
+EO0094,Metwally,Egypt,Cereal + legume,Simultaneous intercrop,Irrigated,"",Inorganic Fertilizer,"","","","",Improved Varieties,"",""
+HK0012,Adeniyi OR,Nigeria,Vegetable-based,Not recorded,Rainfed,"",No fertiliser,"","","","",Improved Varieties,"",Hand Weeding
+HK0041,Awe GO,Nigeria,Vegetable-based,Not recorded,Rainfed,"",Inorganic Fertilizer,"","","",Reduced Tillage,Improved Varieties,"",Hand Weeding
+HK0043,Ayoola OT,Nigeria,Multi-crop (3+ crops),Not recorded,Rainfed,"","","","","",Conventional Tillage,"","",Hand Weeding
+HK0088,Olasantan FO,Nigeria,Cereal + legume,Not recorded,Rainfed,"",Inorganic Fertilizer,"","","",Conventional Tillage,Improved Varieties,Irrigation,Hand Weeding
+HK0093,Olasantan FO,Nigeria,Root/tuber + cereal,Not recorded,Rainfed,"",Inorganic Fertilizer; No fertiliser,"","","",Conventional Tillage,Improved Varieties,Water Harvesting,Hand Weeding
+HK0094,Olasantan FO,Nigeria,Vegetable-based,Not recorded,Rainfed,"",Inorganic Fertilizer,"","","","",Improved Varieties,"",Hand Weeding
+HK0135,Zuofa K,Nigeria,Multi-crop (3+ crops); Root/tuber + cereal,Not recorded,Rainfed,"",Inorganic Fertilizer,"","","","","","",""
+HK0181,Olasantan FO,Nigeria,Vegetable-based,Not recorded,Rainfed,"",Inorganic Fertilizer,"","","","",Improved Varieties,"",Hand Weeding
+HK0205,Fandika IR,Malawi,Cereal + legume,Not recorded,Irrigated + Rainfed,"",Inorganic Fertilizer,"","","","",Improved Varieties,Irrigation,""
+HK0233,Kavamahanga F,Rwanda,Cereal + legume,Not recorded,Rainfed,"",Inorganic Fertilizer,"","","","",Improved Varieties,"",Chemical Weeding (Herbicides); Hand Weeding
+HK0249,Siame J,Zambia,Cereal + legume,Not recorded,Rainfed,"",Inorganic Fertilizer,"","","","",Improved Varieties,"",""
+HK0300,Rusinamhodzi L,Zimbabwe,Other,Not recorded,Rainfed,"",Inorganic Fertilizer,"","","","",Improved Varieties,"",""
+JO0001,Berdjour,Ghana,Cereal + legume,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","","","",Improved Varieties,"",Hand Weeding
+JO0011,Agegnehu,Ethiopia,Cereal + legume,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","","",Conventional Tillage,Improved Varieties,"",""
+JO0028,Chichongue,Mozambique,Cereal + legume,Simultaneous intercrop,Rainfed,"","","","",Mulch,"","","",Chemical Weeding (Herbicides); Hand Weeding
+JO0037,Worku,Ethiopia,Cereal + legume; Multi-crop (3+ crops),Relay intercrop + Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","","","",Improved Varieties,"",""
+JO0042,Namatsheva,Zimbabwe,Cereal + legume,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","","",Conventional Tillage,Improved Varieties,"",Hand Weeding
+JO0078,Bitew,Ethiopia,Cereal + legume,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","","","",Improved Varieties,"",""
+JO0101,Gebremedhin,Ethiopia,Unidentified (single-crop label),Simultaneous intercrop,Rainfed,"","","","","",Conventional Tillage,Improved Varieties,"",""
+JO0104,Hunegnaw,Ethiopia,Cereal + legume,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,pH Control,"","",Conventional Tillage,Improved Varieties,"",""
+JO0131,Metwally,Egypt,Cereal + legume,Simultaneous intercrop,Rainfed,"","",pH Control,Crop Rotation,"","",Improved Varieties,"",""
+JO0134,Maman,Niger,Other,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","","",Conventional Tillage,Improved Varieties,"",Hand Weeding
+JS0006.1,Akonde,Benin,Root/tuber + cereal,Simultaneous intercrop + Tree-based (alley / agroforestry),Rainfed,"",Inorganic Fertilizer,"","","",Conventional Tillage,Improved Varieties,"",Hand Weeding
+JS0042,Osman AN,Burkina Faso,Cereal + legume,Not recorded,Rainfed,Parklands,No fertiliser,"","","",Conventional Tillage,Unimproved Variety,"",Hand Weeding
+JS0055,Zougmore R,Burkina Faso,Cereal + legume,Not recorded,Rainfed,"","","","",Green Manure,Conventional Tillage,"","",""
+JS0064,Wright JP,Gambia,Cereal + legume,Not recorded,Rainfed,"",Inorganic Fertilizer,"","","",Conventional Tillage,Improved Varieties,Water Harvesting,""
+JS0078,Dapaah HK,Ghana,Multi-crop (3+ crops),Not recorded,Rainfed,"",Inorganic Fertilizer,"",Crop Rotation,"","",Improved Varieties; Unimproved Variety,"",""
+JS0116,Abbas M,Egypt,Other; Tree-based (agroforestry / perennial),Not recorded,Irrigated,Alleycropping,Inorganic Fertilizer; Organic Fertilizer,"","","","",Improved Varieties; Unimproved Variety,"",""
+JS0152,Fadl KEM,Sudan,Tree-based (agroforestry / perennial),Not recorded,Rainfed,Alleycropping,"","","","","","","",Hand Weeding
+JS0164,Raddad EY,Sudan,Tree-based (agroforestry / perennial),Not recorded,Rainfed,Agroforestry Pruning,No fertiliser,"","","","",Improved Varieties,"",""
+JS0179,Kimaro AA,Tanzania,Cereal + legume,Not recorded,Rainfed,"",Inorganic Fertilizer; Organic Fertilizer,"","","","",Improved Varieties,"",""
+JS0195,Myaka FA,Tanzania,Other,Not recorded,Rainfed,"","","","","","",Improved Varieties,"",""
+JS0204,Reyes,Tanzania,Tree-based (agroforestry / perennial),Tree-based (alley / agroforestry),Rainfed,Alleycropping,"","","","","","","",Hand Weeding
+JS0223,Vesterager JM,Tanzania,Cereal + legume,Not recorded,Rainfed,"",Inorganic Fertilizer,"","","","",Improved Varieties,Water Harvesting,Hand Weeding
+LM0066,Kolawole GO,Nigeria,Cereal + legume,Not recorded,Rainfed,"",Inorganic Fertilizer,"","","","",Improved Varieties,"",Hand Weeding
+LM0141,Tsubo M,South Africa,Cereal + legume,Not recorded,Irrigated,"",Inorganic Fertilizer,"","","","",Improved Varieties,Irrigation,Hand Weeding
+LM0173,Jama,Kenya,Tree-based (agroforestry / perennial),Tree-based (alley / agroforestry),Rainfed,Alleycropping,Inorganic Fertilizer,"","","","",Improved Varieties,"",Hand Weeding
+LM0279,"","",Tree-based (agroforestry / perennial); Unidentified (single-crop label),Tree-based (alley / agroforestry),Not recorded,,,,,,,,,
+NJ0075,Sahile,Ethiopia,Cereal + legume,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","","","",Improved Varieties; Unimproved Variety,"",""
+NJ0148,Chimonyo,South Africa,Cereal + legume; Vegetable-based,Simultaneous intercrop,Irrigated + Rainfed,"","","","","",Conventional Tillage,Improved Varieties; Unimproved Variety,Deficit Irrigation; Irrigation; Supplemental Irrigation,Hand Weeding
+NM0004,Nassary,Tanzania,Cereal + legume,Simultaneous intercrop,Irrigated,"",Inorganic Fertilizer,"","","","",Improved Varieties,Supplemental Irrigation,Hand Weeding
+NM0028,Oseni,Nigeria,Cereal + legume,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","","",Conventional Tillage,Improved Varieties,"",Chemical Weeding (Herbicides); Hand Weeding
+NM0030,Songa,Kenya,Cereal + cereal; Cereal + legume; Multi-crop (3+ crops),Simultaneous intercrop,Rainfed,,,,,,,,,
+NN0058,Reddy KC,Niger,Cereal + legume,Not recorded,Rainfed,"",Inorganic Fertilizer; Organic Fertilizer,"","",Crop Residue,"",Improved Varieties,"",Hand Weeding
+NN0130.3,Ibeawuchi IC,Nigeria,Multi-crop (3+ crops); Root/tuber + cereal,Not recorded,Rainfed,"","","","","",Reduced Tillage,"","",Hand Weeding
+NN0142,Rusinamhodzi L,Mozambique,Cereal + legume,Not recorded,Rainfed,"",Inorganic Fertilizer; No fertiliser,"","","",Reduced Tillage,Improved Varieties,"",Hand Weeding
+NN0175.2,Murungu FS,South Africa,Multi-crop (3+ crops),Not recorded,Irrigated,"",Inorganic Fertilizer,"","",Green Manure; Mulch,Reduced Tillage,Improved Varieties,Supplemental Irrigation,Hand Weeding
+NN0232,Workayehu,Ethiopia,Cereal + legume,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","","",Conventional Tillage,Improved Varieties,"",Hand Weeding
+NN0250,Taddesse G,Ethiopia,Cereal + legume,Not recorded,Rainfed,"",Inorganic Fertilizer,"","","","",Improved Varieties; Unimproved Variety,"",Hand Weeding
+NN0412,Bekele,Ethiopia,Cereal + legume,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","","","","","",""
+NN0414,Mbanyele,Zimbabwe,Cereal + legume,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","",Mulch,Reduced Tillage,"","",Chemical Weeding (Herbicides); Hand Weeding
+NN0420,Rahman,Ghana,Cereal + legume,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","","",Conventional Tillage,"","",Hand Weeding
+NN0430,Muoneke,Nigeria,Cereal + legume,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","","",Conventional Tillage,Improved Varieties,"",Hand Weeding
+NN0441,Nwokoro,Nigeria,Root/tuber + cereal,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","","",Conventional Tillage,Improved Varieties,"",""
+NN0445,Parwada,Zimbabwe,Cereal + legume,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer; Organic Fertilizer,"","","","",Improved Varieties,Irrigation,""
+NN0490,Abbas,Egypt,Cereal + legume,Simultaneous intercrop,Irrigated,"",Inorganic Fertilizer,"","","","","",Supplemental Irrigation,Hand Weeding
+SP0002,Nurgi,Ethiopia,Cereal + legume,Simultaneous intercrop,Rainfed,"",Inorganic Fertilizer,"","","","","","",""
+SP0005,Fatumah,Uganda,Cereal + legume,Simultaneous intercrop + Tree-based (alley / agroforestry),Rainfed,"",Organic Fertilizer,"","",Mulch,Reduced Tillage,"","",""

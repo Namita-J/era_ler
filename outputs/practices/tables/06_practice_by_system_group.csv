@@ -1,0 +1,80 @@
+system_group,domain,practice,papers
+Cereal + legume,Weeding,Hand Weeding,49
+Vegetable-based,Weeding,Hand Weeding,9
+Multi-crop (3+ crops),Weeding,Hand Weeding,5
+Cereal + legume,Fertiliser,Inorganic Fertilizer,53
+Vegetable-based,Fertiliser,Inorganic Fertilizer,6
+Multi-crop (3+ crops),Fertiliser,Inorganic Fertilizer,6
+Cereal + legume,Tillage,Conventional Tillage,30
+Root/tuber + cereal,Weeding,Hand Weeding,4
+Root/tuber + cereal,Variety,Improved Varieties,4
+Cereal + legume,Variety,Improved Varieties,57
+Vegetable-based,Variety,Improved Varieties,9
+Cereal + legume,Soil cover / residues,Mulch,7
+Cereal + legume,Tillage,Reduced Tillage,8
+Cereal + legume,Agroforestry,Other Agroforestry,1
+Cereal + legume,Fertiliser,Organic Fertilizer,7
+Cereal + legume,Weeding,Chemical Weeding (Herbicides),10
+Cereal + legume,Soil cover / residues,Crop Residue,5
+Root/tuber + legume,Tillage,Conventional Tillage,1
+Root/tuber + legume,Weeding,Hand Weeding,2
+Root/tuber + legume,Variety,Improved Varieties,1
+Root/tuber + legume,Variety,Unimproved Variety,1
+Cereal + legume,Soil cover / residues,Crop Residue Incorporation,1
+Cereal + legume,Water,Deficit Irrigation,2
+Cereal + legume,Water,Irrigation,7
+Cereal + legume,Water,Water Harvesting,4
+Cereal + legume,Water,Supplemental Irrigation,5
+Other,Variety,Improved Varieties,5
+Other,Fertiliser,Inorganic Fertilizer,4
+Vegetable-based,Tillage,Conventional Tillage,3
+Multi-crop (3+ crops),Tillage,Conventional Tillage,2
+Vegetable-based,Soil cover / residues,Crop Residue,1
+Multi-crop (3+ crops),Soil cover / residues,Crop Residue,1
+Multi-crop (3+ crops),Variety,Improved Varieties,4
+Cereal + legume,Variety,Unimproved Variety,7
+Vegetable-based,Water,Supplemental Irrigation,2
+Root/tuber + legume,Fertiliser,Inorganic Fertilizer,1
+Root/tuber + legume,Soil cover / residues,Mulch,1
+Unidentified (single-crop label),Weeding,Hand Weeding,1
+Unidentified (single-crop label),Variety,Improved Varieties,3
+Unidentified (single-crop label),Fertiliser,Inorganic Fertilizer,2
+Cereal + legume,Agroforestry,Alleycropping,1
+Tree-based (agroforestry / perennial),Variety,Improved Varieties,4
+Tree-based (agroforestry / perennial),Agroforestry,Multistrata Agroforestry,1
+Tree-based (agroforestry / perennial),Other,pH Control,1
+Vegetable-based,Variety,Unimproved Variety,2
+Cereal + legume,Other,pH Control,3
+Unidentified (single-crop label),Other,pH Control,1
+Vegetable-based,Fertiliser,No fertiliser,1
+Vegetable-based,Tillage,Reduced Tillage,1
+Root/tuber + cereal,Tillage,Conventional Tillage,3
+Root/tuber + cereal,Fertiliser,Inorganic Fertilizer,4
+Root/tuber + cereal,Fertiliser,No fertiliser,1
+Root/tuber + cereal,Water,Water Harvesting,1
+Unidentified (single-crop label),Tillage,Conventional Tillage,1
+Cereal + legume,Rotation,Crop Rotation,1
+Other,Tillage,Conventional Tillage,1
+Other,Weeding,Hand Weeding,1
+Cereal + legume,Fertiliser,No fertiliser,2
+Cereal + legume,Agroforestry,Parklands,1
+Cereal + legume,Soil cover / residues,Green Manure,1
+Multi-crop (3+ crops),Rotation,Crop Rotation,1
+Multi-crop (3+ crops),Variety,Unimproved Variety,1
+Tree-based (agroforestry / perennial),Agroforestry,Alleycropping,4
+Other,Agroforestry,Alleycropping,1
+Tree-based (agroforestry / perennial),Fertiliser,Inorganic Fertilizer,2
+Tree-based (agroforestry / perennial),Fertiliser,Organic Fertilizer,1
+Other,Fertiliser,Organic Fertilizer,1
+Tree-based (agroforestry / perennial),Variety,Unimproved Variety,1
+Other,Variety,Unimproved Variety,1
+Tree-based (agroforestry / perennial),Weeding,Hand Weeding,3
+Tree-based (agroforestry / perennial),Agroforestry,Agroforestry Pruning,1
+Tree-based (agroforestry / perennial),Fertiliser,No fertiliser,1
+Vegetable-based,Water,Deficit Irrigation,1
+Vegetable-based,Water,Irrigation,1
+Root/tuber + cereal,Tillage,Reduced Tillage,1
+Multi-crop (3+ crops),Tillage,Reduced Tillage,2
+Multi-crop (3+ crops),Soil cover / residues,Green Manure,1
+Multi-crop (3+ crops),Soil cover / residues,Mulch,1
+Multi-crop (3+ crops),Water,Supplemental Irrigation,1

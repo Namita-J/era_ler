@@ -416,6 +416,27 @@ show_fig("05a_papers_by_year"); show_fig("05b_years_per_paper")
 
 `r years_per_paper[n_years == "No year", papers]` papers give no calendar year for their experiments. Years averaged together in a paper are counted as years covered.
 
+## Practices
+
+Which management practices go with the intercrops? Practices come from ERA's practice codes on the intercrop arm (fertiliser, tillage, variety, weeding, water, soil cover, agroforestry); the intercropping codes themselves are left out. The intercrop design (simultaneous, relay or sequential) comes from ERA's intercrop table, and rainfed vs irrigated from ERA's irrigation flag. For LER values found only in the raw extraction, the practice codes were copied from another row of the same paper and site, so they describe the paper, not the individual treatment. The analysis is in `r_scripts/practice_mapping.R`; outputs are in `outputs/practices/`, including a one-row-per-paper practice map (`data/practices_by_paper.csv`).
+
+```{r practices, echo=T, message=F}
+source("r_scripts/practice_mapping.R")
+show_pr <- function(n) knitr::include_graphics(normalizePath(file.path(pr_dir, "figures", paste0(n, ".png"))), rel_path = FALSE)
+cl <- unique(L[system_group == "Cereal + legume", paper])
+cl_water <- unique(L[paper %in% cl, .(paper, water_regime)])[, .(regimes = paste(sort(unique(water_regime)), collapse = " + ")), by = paper]
+show_pr("06a_papers_by_practice"); show_pr("06b_system_practice_papers")
+knitr::kable(design_tab, caption = "Intercrop design (papers)")
+knitr::kable(water_tab, caption = "Rainfed vs irrigated (papers)")
+knitr::kable(contrast_tab, caption = "Papers reporting LER under more than one level of a practice")
+```
+
+- **Design.** `r design_tab[design == "Simultaneous intercrop", papers]` papers are simultaneous intercrops only; relay or sequential designs appear in `r design_tab[grepl("Relay|Sequential", design), sum(papers)]` papers, and `r design_tab[design == "Not recorded", papers]` papers have no intercrop design recorded in ERA.
+- **Water.** `r water_tab[regimes == "Rainfed", papers]` papers are rainfed only and `r water_tab[grepl("Irrigated", regimes), sum(papers)]` include irrigated intercrops. Of the `r length(cl)` cereal–legume papers, `r cl_water[regimes == "Rainfed", .N]` are rainfed only. Irrigated experiments will need to be treated separately when looking for drought stress.
+- **Co-applied practices.** Most intercrops are coded with an improved variety (`r prac_tab[practice == "Improved Varieties", papers]` papers), inorganic fertiliser (`r prac_tab[practice == "Inorganic Fertilizer", papers]`) and hand weeding (`r prac_tab[practice == "Hand Weeding", papers]`); these are largely routine background management. Reduced tillage, mulch/residues, water harvesting and agroforestry are each in `r prac_tab[practice == "Reduced Tillage", papers]` or fewer papers.
+- **Within-paper contrasts.** `r n_contrast` papers report LER under more than one level of a practice (mostly fertiliser, tillage and variety), `r uniqueN(contrast_codes[paper %in% cl, paper])` of them cereal–legume. These allow practice × season comparisons within the same experiment once climate is linked.
+- **Not coded in ERA.** Row arrangement, planting density and additive vs replacement designs are not coded consistently, so they cannot be mapped without going back to the papers.
+
 # Reassessing the research questions
 
 | Supervisor | Suggested research direction | Evidence required | Evidence currently available | Current feasibility |

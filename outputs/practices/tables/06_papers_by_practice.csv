@@ -1,0 +1,25 @@
+domain,practice,papers,pct
+Agroforestry,Alleycropping,5,5
+Agroforestry,Agroforestry Pruning,1,1
+Agroforestry,Multistrata Agroforestry,1,1
+Agroforestry,Other Agroforestry,1,1
+Agroforestry,Parklands,1,1
+Fertiliser,Inorganic Fertilizer,71,66
+Fertiliser,Organic Fertilizer,8,7
+Fertiliser,No fertiliser,5,5
+Other,pH Control,4,4
+Rotation,Crop Rotation,2,2
+Soil cover / residues,Mulch,9,8
+Soil cover / residues,Crop Residue,6,6
+Soil cover / residues,Green Manure,2,2
+Soil cover / residues,Crop Residue Incorporation,1,1
+Tillage,Conventional Tillage,39,36
+Tillage,Reduced Tillage,11,10
+Variety,Improved Varieties,81,75
+Variety,Unimproved Variety,11,10
+Water,Irrigation,7,6
+Water,Supplemental Irrigation,7,6
+Water,Water Harvesting,5,5
+Water,Deficit Irrigation,2,2
+Weeding,Hand Weeding,68,63
+Weeding,Chemical Weeding (Herbicides),10,9
